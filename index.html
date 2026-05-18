@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salazones Ferrando — Catálogo Oficial</title>
+    <meta name="description" content="Gildas artesanales en Callosa d'en Sarrià. Pedidos exclusivos por WhatsApp.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --color-blanco-roto: #FBF9F6;
+            --color-arena: #E5DCD2;
+            --color-oliva: #4A533C;
+            --color-negro: #1C1C1C;
+            --color-blanco: #FFFFFF;
+            --color-whatsapp: #25D366;
+            
+            --font-serif: 'Cormorant Garamond', serif;
+            --font-sans: 'Inter', sans-serif;
+            
+            --transition-smooth: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            overflow-x: hidden; /* Evita cualquier desplazamiento lateral */
+        }
+
+        body {
+            background-color: var(--color-blanco-roto);
+            color: var(--color-negro);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        h1, h2, h3, .logo-text {
+            font-family: var(--font-serif);
+            font-weight: 400;
+        }
+
+        .section-title {
+            font-size: clamp(1.8rem, 5vw, 2.5rem);
+            text-align: center;
+            margin-bottom: 50px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            position: relative;
+            padding-bottom: 20px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 1px;
+            background-color: var(--color-negro);
+        }
+
+        /* Botón con efecto de llenado líquido */
+        .btn-order {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px 24px;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+            border: 1px solid var(--color-negro);
+            background-color: transparent;
+            color: var(--color-negro);
+            width: 100%;
+            font-weight: 500;
+            position: relative;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .btn-order::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--color-negro);
+            z-index: -1;
+            transform: translateY(102%);
+            transition: var(--transition-smooth);
+        }
+
+        .btn-order:hover {
+            color: var(--color-blanco-roto);
+        }
+
+        .btn-order:hover::before {
+            transform: translateY(0);
+        }
+
+        /* ==========================================================================
+           CABECERA TOTALMENTE FIJA Y LIMPIA
+           ========================================================================== */
+        .header-wrapper {
+            position: relative;
+            z-index: 990;
+            width: 100%;
+            background-color: var(--color-blanco-roto);
+        }
+
+        .notice-bar {
+            background-color: var(--color-oliva);
+            color: var(--color-blanco-roto);
+            text-align: center;
+            padding: 10px 20px;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 500;
+            width: 100%;
+        }
+
+        .site-header {
+            background-color: var(--color-blanco-roto);
+            border-bottom: 1px solid rgba(28, 28, 28, 0.08);
+            width: 100%;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Logotipo */
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--color-negro);
+        }
+
+        .logo-icon-container {
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-icon-svg {
+            width: 100%;
+            height: 100%;
+            fill: var(--color-oliva);
+        }
+
+        .logo-text {
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 600;
+            line-height: 1;
+        }
+
+        /* Menú de Navegación */
+        .main-nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .main-nav a {
+            text-decoration: none;
+            color: var(--color-negro);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 500;
+        }
+
+        /* Hamburguesa Móvil */
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            flex-direction: column;
+            gap: 5px;
+            padding: 5px;
+        }
+
+        .menu-toggle span {
+            width: 22px;
+            height: 2px;
+            background-color: var(--color-negro);
+            transition: var(--transition-smooth);
+        }
+
+        .menu-toggle.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+        .menu-toggle.active span:nth-child(2) { opacity: 0; }
+        .menu-toggle.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+        /* ==========================================================================
+           HERO SECTION
+           ========================================================================== */
+        .hero {
+            padding: 80px 0;
+            text-align: center;
+            background: linear-gradient(180deg, var(--color-arena) 0%, var(--color-blanco-roto) 100%);
+        }
+
+        .hero-content {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 7vw, 4rem); 
+            line-height: 1.2;
+            letter-spacing: 4px; 
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            color: var(--color-negro);
+        }
+
+        .hero p {
+            font-size: clamp(0.95rem, 2vw, 1.15rem);
+            max-width: 520px;
+            margin: 0 auto;
+            color: #444;
+            font-weight: 300;
+        }
+
+        @keyframes fadeInUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ==========================================================================
+           CATÁLOGO DE GILDAS
+           ========================================================================== */
+        .catalog-section {
+            padding: 70px 0 100px 0;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px 30px;
+        }
+
+        .product-card {
+            background-color: var(--color-blanco);
+            display: flex;
+            flex-direction: column;
+            border: 1px solid rgba(28, 28, 28, 0.02);
+            opacity: 0;
+            transform: translateY(30px) scale(0.98);
+            transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+        }
+
+        .product-card.revealed {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(28, 28, 28, 0.05);
+        }
+
+        .product-image {
+            overflow: hidden;
+            aspect-ratio: 1 / 1;
+            background-color: #f0ede9;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+
+        .product-info {
+            padding: 30px 25px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            text-align: center; 
+        }
+
+        .product-name {
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+
+        .product-desc {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 25px;
+            flex-grow: 1;
+            font-weight: 300;
+        }
+
+        /* ==========================================================================
+           BOTÓN WHATSAPP FLOTANTE FIX
+           ========================================================================== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background-color: var(--color-negro);
+            color: var(--color-blanco-roto);
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            z-index: 999;
+            transition: var(--transition-smooth);
+        }
+
+        .whatsapp-float:hover {
+            background-color: var(--color-whatsapp);
+            transform: scale(1.1) rotate(8deg);
+        }
+
+        .whatsapp-float svg {
+            fill: currentColor;
+            width: 24px;
+            height: 24px;
+        }
+
+        /* FOOTER */
+        .site-footer {
+            background-color: var(--color-negro);
+            color: rgba(251, 249, 246, 0.35);
+            padding: 45px 0;
+            font-size: 0.8rem;
+            text-align: center;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        /* ==========================================================================
+           RESPONSIVE REHECHO CORRECTAMENTE SIN DESPLAZAMIENTO LATERAL
+           ========================================================================== */
+        @media (max-width: 1024px) {
+            .products-grid { grid-template-columns: repeat(2, 1fr); gap: 30px; }
+        }
+
+        @media (max-width: 768px) {
+            .menu-toggle { display: flex; }
+
+            /* Menú lateral completamente aislado del contenedor principal */
+            .main-nav {
+                position: fixed;
+                top: 0;
+                right: 0;
+                width: 260px;
+                height: 100vh;
+                background-color: var(--color-blanco);
+                z-index: 1000;
+                padding: 100px 30px;
+                transform: translateX(100%);
+                transition: var(--transition-smooth);
+                box-shadow: -10px 0 30px rgba(0,0,0,0.05);
+            }
+
+            .main-nav.active {
+                transform: translateX(0);
+            }
+
+            .main-nav ul {
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            .main-nav a {
+                font-size: 1.2rem;
+                font-family: var(--font-serif);
+                text-transform: none;
+            }
+
+            .products-grid { grid-template-columns: 1fr; gap: 35px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-wrapper">
+        <div class="notice-bar">
+            Pedido Mínimo 100€ — Gestión Exclusiva por WhatsApp
+        </div>
+
+        <header class="site-header">
+            <div class="header-container">
+                
+                <a href="#" class="logo-area">
+                    <div class="logo-icon-container">
+                        <svg class="logo-icon-svg" viewBox="0 0 24 24">
+                            <path d="M12 2C7.58 2 4 5.58 4 10c0 5.52 4.48 12 8 12s8-6.48 8-12c0-4.42-3.58-8-8-8zm0 11c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3z"/>
+                        </svg>
+                    </div>
+                    <span class="logo-text">Salazones Ferrando</span>
+                </a>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menú">
+                    <span></span><span></span><span></span>
+                </button>
+                
+                <nav class="main-nav" id="mainNav">
+                    <ul>
+                        <li><a href="#catalogo">Catálogo Gildas</a></li>
+                        <li><a href="https://wa.me/34600000000" target="_blank" rel="noopener">Contacto</a></li>
+                    </ul>
+                </nav>
+
+            </div>
+        </header>
+    </div>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Salazones Ferrando</h1>
+                    <p>Nuestra gama exclusiva de Gildas artesanales listas para su entrega directa.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalogo" class="catalog-section">
+            <div class="container">
+                <h2 class="section-title">Nuestras 5 Gildas Especiales</h2>
+                
+                <div class="products-grid">
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1608897013039-887f21d8c804?q=80&w=600" alt="Gilda con Anchoa">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Gilda con Anchoa</h3>
+                            <p class="product-desc">Anchoa del Cantábrico seleccionada a mano, piparra tierna y oliva manzanilla de primer calibre.</p>
+                            <a href="https://wa.me/34600000000?text=Hola.%20Quiero%20solicitar%20un%20pedido%20de:%20Gilda%20con%20Anchoa." class="btn-order" target="_blank" rel="noopener">Añadir al pedido</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=600" alt="Gilda con Queso">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Gilda con Queso</h3>
+                            <p class="product-desc">Dado de queso curado macerado en AOVE, contrastado con la acidez perfecta de la piparra.</p>
+                            <a href="https://wa.me/34600000000?text=Hola.%20Quiero%20solicitar%20un%20pedido%20de:%20Gilda%20con%20Queso." class="btn-order" target="_blank" rel="noopener">Añadir al pedido</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1541532713592-79a0317b6b77?q=80&w=600" alt="Gilda con Jamón Ibérico">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Gilda con Jamón Ibérico</h3>
+                            <p class="product-desc">Viruta noble de jamón de bellota ibérico trenzada con oliva selecta de nuestra firma.</p>
+                            <a href="https://wa.me/34600000000?text=Hola.%20Quiero%20solicitar%20un%20pedido%20de:%20Gilda%20con%20Jamón%20Ibérico." class="btn-order" target="_blank" rel="noopener">Añadir al pedido</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?q=80&w=600" alt="Gilda con Oliva Negra">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Gilda con Oliva Negra</h3>
+                            <p class="product-desc">Variedad cuquillo negra natural de sabor carnoso e intenso, combinada artesanalmente.</p>
+                            <a href="https://wa.me/34600000000?text=Hola.%20Quiero%20solicitar%20un%20pedido%20de:%20Gilda%20con%20Oliva%20Negra." class="btn-order" target="_blank" rel="noopener">Añadir al pedido</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1471193945509-9ad0617afabf?q=80&w=600" alt="Gilda con Piparra Picante">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Gilda con Piparra Picante</h3>
+                            <p class="product-desc">Para los amantes del picante sutil. Doble piparra seleccionada del norte y toque alegre.</p>
+                            <a href="https://wa.me/34600000000?text=Hola.%20Quiero%20solicitar%20un%20pedido%20de:%20Gilda%20con%20Piparra%20Picante." class="btn-order" target="_blank" rel="noopener">Añadir al pedido</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <a href="https://wa.me/34600000000?text=Hola%20Salazones%20Ferrando.%20Quiero%20información%20sobre%20un%20pedido." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24">
+            <path d="M12.004 2c-5.518 0-9.996 4.477-9.996 9.995 0 1.764.459 3.42 1.259 4.874l-1.267 4.624 4.743-1.243c1.411.755 3.013 1.185 4.716 1.185 5.517 0 9.996-4.477 9.996-9.995S17.521 2 12.004 2zm5.724 14.168c-.244.688-1.213 1.251-1.688 1.303-.462.051-.933.078-1.554-.117-.384-.121-.871-.284-1.503-.556-2.678-1.152-4.408-3.87-4.542-4.049-.134-.179-1.002-1.335-1.002-2.547 0-1.212.634-1.81.86-2.051.226-.241.494-.302.658-.302.164 0 .329.002.473.009.149.007.351-.057.549.421.203.49.693 1.692.753 1.812.06.121.101.262.021.422-.081.161-.121.262-.242.403-.121.141-.253.313-.362.422-.121.121-.248.252-.107.493.141.241.628 1.035 1.348 1.674.928.824 1.708 1.077 1.949 1.198.241.121.382.101.523-.06.141-.161.603-.703.764-.944.161-.241.321-.201.543-.121.221.081 1.407.663 1.648.784.241.121.402.181.463.282.06.1.06.583-.184 1.271z"/>
+        </svg>
+    </a>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Salazones Ferrando. Callosa d'en Sarrià. Calidad Gourmet.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const mainNav = document.getElementById('mainNav');
+        const navLinks = document.querySelectorAll('.main-nav a');
+
+        menuToggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            menuToggle.classList.toggle('active');
+            mainNav.classList.toggle('active');
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                mainNav.classList.remove('active');
+            });
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!mainNav.contains(e.target) && !menuToggle.contains(e.target)) {
+                menuToggle.classList.remove('active');
+                mainNav.classList.remove('active');
+            }
+        });
+
+        // Scroll Reveal Animación
+        const cards = document.querySelectorAll('.product-card');
+        const revealOnScroll = () => {
+            const triggerBottom = window.innerHeight * 0.9;
+            cards.forEach(card => {
+                const cardTop = card.getBoundingClientRect().top;
+                if(cardTop < triggerBottom) {
+                    card.classList.add('revealed');
+                }
+            });
+        };
+        window.addEventListener('scroll', revealOnScroll);
+        window.addEventListener('load', revealOnScroll);
+    </script>
+</body>
+</html>
