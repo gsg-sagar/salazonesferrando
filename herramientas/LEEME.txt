@@ -1,0 +1,22 @@
+HERRAMIENTAS (no forman parte de la web publicada)
+
+1-VER-WEB-LOCAL.bat            Abre la web en http://localhost:8020 para revisarla antes de publicar.
+                               (8000 y 8010 los usan otras webs; si el 8020 esta ocupado prueba el siguiente.)
+2-PUBLICAR-EN-GITHUB.bat       Sube los cambios a GitHub; GitHub Pages publica la web en 1-2 minutos.
+ORDENAR-ARCHIVOS-ANTIGUOS.bat  Solo una vez: guarda las fotos sueltas de Instagram y borra web-nueva.
+
+servidor_local.py   Servidor que usan los .bat (sin cache, con puerto libre automatico).
+documentacion\      EDITAR-TIENDA.md (precios, productos, fotos, telefono) y PUBLICAR.md.
+material\           Originales de trabajo (fotos de Instagram sin retocar). No se publican.
+prototipo-anterior\ Copia de la web anterior por si hiciera falta volver atras.
+
+ESTRUCTURA DE LA WEB
+  index.html            Pagina principal (tienda, bandejas, receta, como pedir, contacto)
+  404.html              Pagina de error
+  datos\catalogo.js     PRODUCTOS, PRECIOS Y CONFIGURACION (telefono, correo, Bizum, minimo)
+  assets\css\           Estilos
+  assets\js\            Carrito y pedidos por WhatsApp / correo
+  assets\fonts\         Tipografias (Young Serif y Figtree), servidas desde la propia web
+  imagenes\productos\   Fotos de producto (cuadradas, 900 px)
+  imagenes\web\         Portada, eventos y receta
+  imagenes\galeria\     Fotos del mostrador
