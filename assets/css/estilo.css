@@ -219,3 +219,16 @@ footer a{color:#fff}
  .legal{padding:28px 16px 56px}
  .legal table{display:block;overflow-x:auto}
 }
+
+/* barra de pedido (solo móvil) y vaciar */
+.orderbar{display:none}
+.clear{background:none;border:0;color:var(--mute);text-decoration:underline;cursor:pointer;font-size:14px;min-height:36px;justify-self:center}
+@media(max-width:860px){
+ .orderbar{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:35;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:0 20px;border:0;border-radius:999px;background:var(--plum);color:var(--bg);font-weight:600;font-size:15px;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+ .orderbar[hidden]{display:none}
+ .orderbar strong{font-family:var(--serif);font-weight:400;font-size:20px}
+ .orderbar .obgo{margin-left:auto}
+ body.hasbar .fab{bottom:calc(78px + env(safe-area-inset-bottom,0px))}
+ body.hasbar .toast{bottom:150px}
+ body.hasbar{padding-bottom:80px}
+}

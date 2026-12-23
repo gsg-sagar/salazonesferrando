@@ -72,6 +72,8 @@ let sent = null;
 function minDate(){ const d=new Date(); d.setDate(d.getDate()+CFG.diasAntelacion); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
 function render(){
   $('#count').textContent = units();
+  const ob=$('#orderBar'); ob.hidden = !cart.length || !!sent; $('#obCount').textContent=units(); $('#obTotal').textContent=eur(total());
+  document.body.classList.toggle('hasbar', !ob.hidden);
   const db=$('#db'), df=$('#df');
   if(sent){
     db.innerHTML = `<div class="ok"><h3>Pedido preparado</h3><p style="margin:0">Si no se ha abierto ${sent.via==='email'?'tu correo':'WhatsApp'}, usa los botones o copia el texto y envíalo al <b>+34 662 377 879</b>${sent.via==='email'?` o a <b>${esc(CFG.email)}</b>`:''}.</p><pre id="msg">${esc(sent.text)}</pre>
@@ -105,6 +107,7 @@ function render(){
   df.innerHTML = `<div class="tot"><span>Total (${units()} art.)</span><b>${eur(t)}</b></div>
    ${short?`<p class="err">Pedido mínimo: ${eur(CFG.pedidoMinimo)}</p>`:''}
    <p class="err" id="err"></p>
+   <button class="clear" id="clearCart" type="button">Vaciar pedido</button>
    <button class="btn wa" id="sendWa" ${short?'disabled':''}>Enviar pedido por WhatsApp</button>
    ${CFG.email?`<button class="btn ghost" id="sendMail" ${short?'disabled':''}>Enviar por correo</button>`:`<button class="btn ghost" disabled>Pedido por correo · próximamente</button>`}`;
 }
@@ -152,6 +155,8 @@ document.addEventListener('click',e=>{
   if(e.target.id==='sendWa') buildOrder('wa');
   if(e.target.id==='sendMail'&&CFG.email) buildOrder('email');
   if(e.target.id==='goShop') closeCart();
+  if(e.target.id==='clearCart'&&confirm('¿Vaciar todo el pedido?')){ cart=[]; save(); render(); }
+  if(e.target.closest('#orderBar')) openCart();
   if(e.target.id==='newOrder'){ sent=null; render(); closeCart(); }
   if(e.target.id==='copy'){ navigator.clipboard.writeText(sent.text).then(()=>toast('Pedido copiado')).catch(()=>toast('Selecciona el texto y cópialo')); }
 });
