@@ -7,7 +7,7 @@
 <meta name="description" content="Condiciones de uso y pedido de la web de Salazones Ferrando, Callosa d'en Sarrià.">
 <meta name="robots" content="noindex,follow">
 <link rel="icon" href="favicon.png">
-<link rel="stylesheet" href="assets/css/estilo.css">
+<link rel="stylesheet" href="assets/css/estilo.css?v=20261223">
 </head>
 <body>
 <header><div class="hd">
@@ -47,7 +47,7 @@
 
 <p class="nav2"><a href="aviso-legal">Aviso legal</a> · <a href="privacidad">Privacidad</a> · <a href="cookies">Cookies</a> · <a href="condiciones">Condiciones de uso y pedido</a> · <a href="./">Volver a la tienda</a></p>
 </main>
-<script src="datos/cargar.js"></script>
+<script src="datos/cargar.js?v=20261223"></script>
 <script>
 tiendaLista.then(function(){var L=(window.CFG&&CFG.legal)||{};var map={titular:L.titular,nif:L.nif,domicilio:L.domicilio,email:(window.CFG&&CFG.email)||''};
 document.querySelectorAll('[data-l]').forEach(function(e){var v=map[e.dataset.l];if(v){e.textContent=v}else if(e.dataset.l==='email'){e.textContent='consulta por WhatsApp o teléfono'}else{e.textContent='[pendiente de completar]';e.className='pend'}})});
