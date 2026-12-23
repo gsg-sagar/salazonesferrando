@@ -410,7 +410,8 @@
     "diasAntelacion": 1,
     "titular": "",
     "nif": "",
-    "domicilio": ""
+    "domicilio": "",
+    "cobroTarjeta": false
   },
   "galeria": [
     {

@@ -93,6 +93,9 @@ content:
     - name: email
       label: Correo que recibe pedidos (déjalo vacío si no lo usas)
       type: string
+    - name: cobroTarjeta
+      label: Ofrecer pago con tarjeta (activar solo cuando el banco te haya dado el enlace de pago)
+      type: boolean
     - name: pedidoMinimo
       label: Pedido mínimo en euros (0 = sin mínimo)
       type: number

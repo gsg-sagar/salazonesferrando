@@ -79,7 +79,7 @@ function render(){
   if(sent){
     db.innerHTML = `<div class="ok"><h3>Pedido preparado</h3><p style="margin:0">Si no se ha abierto ${sent.via==='email'?'tu correo':'WhatsApp'}, usa los botones o copia el texto y envíalo al <b>+34 662 377 879</b>${sent.via==='email'?` o a <b>${esc(CFG.email)}</b>`:''}.</p><pre id="msg">${esc(sent.text)}</pre>
       <div class="links"><a class="btn" href="${esc(sent.wa)}" target="_blank" rel="noopener">WhatsApp</a>${CFG.email?`<a class="btn ghost" href="${esc(sent.mail)}">Correo</a>`:''}<button class="btn ghost" id="copy">Copiar</button></div>
-      <p style="margin:0;font-size:14px;color:var(--mute)">${sent.pay==='bizum'?`Paga por Bizum al ${esc(CFG.bizum)} cuando te confirmemos el pedido.`:sent.pay==='transferencia'?'Te enviaremos los datos de la cuenta al confirmar el pedido.':'Pagas en tienda al recogerlo.'}</p></div>
+      <p style="margin:0;font-size:14px;color:var(--mute)">${sent.pay==='bizum'?`Paga por Bizum al ${esc(CFG.bizum)} cuando te confirmemos el pedido.`:sent.pay==='tarjeta'?'Cuando confirmemos el pedido te enviaremos por WhatsApp un enlace de pago seguro para pagar con tarjeta.':'Pagas en tienda al recogerlo.'}</p></div>
       <button class="btn ghost" id="newOrder">Hacer otro pedido</button>`;
     df.innerHTML=''; return;
   }
@@ -100,7 +100,7 @@ function render(){
     <label>Día de recogida<input id="fDate" type="date" min="${minDate()}" required></label></div>
     <label>Hora aproximada<select id="fHour"><option>Por la mañana</option><option>Al mediodía</option><option>Por la tarde</option></select></label>
     <div><div style="font-size:14px;font-weight:600;margin-bottom:4px">Forma de pago</div>
-     <div class="seg"><label><input type="radio" name="pay" id="payB" value="bizum" checked><span>Bizum</span></label><label><input type="radio" name="pay" id="payT" value="transferencia"><span>Transferencia</span></label><label><input type="radio" name="pay" id="payS" value="tienda"><span>En tienda</span></label></div></div>
+     <div class="seg" style="--n:${CFG.tarjeta?3:2}"><label><input type="radio" name="pay" id="payB" value="bizum" checked><span>Bizum</span></label>${CFG.tarjeta?'<label><input type="radio" name="pay" id="payT" value="tarjeta"><span>Tarjeta</span></label>':''}<label><input type="radio" name="pay" id="payS" value="tienda"><span>En tienda</span></label></div></div>
     <label>Notas (opcional)<textarea id="fNote" placeholder="Alergias, cortes, mensaje para un regalo…"></textarea></label>
    </form>`;
   if(prev) writeForm(prev);
@@ -120,7 +120,7 @@ function buildOrder(via){
   if(!f.n.trim()||f.t.replace(/\D/g,'').length<9||!f.d){ err.textContent='Rellena nombre, teléfono y día de recogida.'; return; }
   err.textContent='';
   const [y,m,d]=f.d.split('-'); const date=new Date(+y,+m-1,+d).toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
-  const payTxt={bizum:'Bizum',transferencia:'Transferencia',tienda:'Al recoger'}[f.p];
+  const payTxt={bizum:'Bizum',tarjeta:'Tarjeta (enlace de pago)',tienda:'Al recoger'}[f.p];
   const text = `*NUEVO PEDIDO · Salazones Ferrando*\n\n` +
     cart.map(i=>`• ${i.q} × ${i.name} (${i.v}) — ${eur(i.price*i.q)}`).join('\n') +
     `\n\n*Total: ${eur(total())}*\n\nNombre: ${f.n.trim()}\nTeléfono: ${f.t.trim()}\nRecogida: ${date}, ${f.h.toLowerCase()}\nPago: ${payTxt}` + (f.no.trim()?`\nNotas: ${f.no.trim()}`:'');
@@ -167,6 +167,10 @@ $('#evAdd').addEventListener('click',()=>{ const r=evCalc(); add({id:'evento-'+e
 
 addEventListener('claude:export',e=>e.detail.setRows('#grid',P.map(p=>({Producto:p.n,Categoría:p.c,Descripción:p.d,Formatos:p.v.map(v=>v[0]+': '+eur(v[1])).join(' / ')}))));
 
+if(CFG.tarjeta){
+  const chips=document.querySelector('.pay'); if(chips) chips.insertAdjacentHTML('afterbegin','<span>Tarjeta (enlace seguro)</span>');
+  const fq=[...document.querySelectorAll('.faqs details')].find(x=>/se paga/.test(x.textContent)); if(fq) fq.querySelector('p').textContent='Por Bizum, con tarjeta mediante un enlace de pago seguro que te enviamos por WhatsApp al confirmar el pedido, o al recogerlo. No se paga en la web.';
+}
 drawTabs(); drawGrid(); evCalc(); render();
 const hot=window.claude?.hot;
 if(hot){ hot.snapshot(()=>({f:readForm(),cat})); hot.ready(d=>{ if(d&&d.cat){cat=d.cat;drawTabs();drawGrid();} if(d&&d.f&&$('#co')) writeForm(d.f); }); }

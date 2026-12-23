@@ -6,7 +6,7 @@ window.tiendaLista = fetch('datos/tienda.json', {cache: 'no-cache'})
     var a = d.ajustes || {};
     window.CFG = {
       whatsapp: String(a.whatsapp || '').replace(/\D/g, ''),
-      email: a.email || '', bizum: a.bizum || '',
+      email: a.email || '', bizum: a.bizum || '', tarjeta: a.cobroTarjeta === true,
       pedidoMinimo: +a.pedidoMinimo || 0,
       diasAntelacion: a.diasAntelacion == null ? 1 : +a.diasAntelacion,
       legal: {titular: a.titular || '', nif: a.nif || '', domicilio: a.domicilio || ''}
