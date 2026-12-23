@@ -1,14 +1,4 @@
 {
-  "ajustes": {
-    "whatsapp": "34662377879",
-    "bizum": "662 377 879",
-    "email": "",
-    "pedidoMinimo": 0,
-    "diasAntelacion": 1,
-    "titular": "",
-    "nif": "",
-    "domicilio": ""
-  },
   "categorias": [
     {
       "id": "gildas",
@@ -29,27 +19,26 @@
   ],
   "productos": [
     {
-      "id": "gilda-anchoa",
-      "categoria": "gildas",
       "nombre": "Gilda clásica de anchoa",
+      "categoria": "gildas",
       "descripcion": "Anchoa del Cantábrico, piparra tierna y aceituna manzanilla, en aceite de oliva.",
       "imagen": "/imagenes/productos/gilda.jpg",
       "etiqueta": "La de siempre",
       "formatos": [
         {
           "nombre": "Caja 6 uds",
-          "precio": 11.5
+          "precio": 1000
         },
         {
           "nombre": "Caja 12 uds",
           "precio": 21
         }
-      ]
+      ],
+      "id": "gilda-anchoa"
     },
     {
-      "id": "gilda-boqueron",
-      "categoria": "gildas",
       "nombre": "Gilda de boquerón",
+      "categoria": "gildas",
       "descripcion": "Boquerón en vinagre, piparra y aceituna. Suave y fresca.",
       "imagen": "/imagenes/productos/gilda-boqueron.jpg",
       "dibujo": "fish",
@@ -62,12 +51,12 @@
           "nombre": "Caja 12 uds",
           "precio": 17.5
         }
-      ]
+      ],
+      "id": "gilda-boqueron"
     },
     {
-      "id": "gilda-queso",
-      "categoria": "gildas",
       "nombre": "Gilda de queso curado",
+      "categoria": "gildas",
       "descripcion": "Dado de queso curado, aceituna y anchoa con un hilo de aceite.",
       "imagen": "/imagenes/productos/gilda-queso.jpg",
       "formatos": [
@@ -79,12 +68,12 @@
           "nombre": "Caja 12 uds",
           "precio": 19.5
         }
-      ]
+      ],
+      "id": "gilda-queso"
     },
     {
-      "id": "gilda-picante",
-      "categoria": "gildas",
       "nombre": "Gilda picante",
+      "categoria": "gildas",
       "descripcion": "Doble piparra y guindilla para los que quieren un punto más.",
       "imagen": "/imagenes/productos/piparras.jpg",
       "formatos": [
@@ -96,12 +85,12 @@
           "nombre": "Caja 12 uds",
           "precio": 19.5
         }
-      ]
+      ],
+      "id": "gilda-picante"
     },
     {
-      "id": "banderilla-marinera",
-      "categoria": "gildas",
       "nombre": "Banderilla marinera",
+      "categoria": "gildas",
       "descripcion": "Langostino, huevo de codorniz, anchoa y aceituna negra.",
       "imagen": "/imagenes/productos/marinera.jpg",
       "etiqueta": "Novedad",
@@ -114,12 +103,12 @@
           "nombre": "Caja 12 uds",
           "precio": 26
         }
-      ]
+      ],
+      "id": "banderilla-marinera"
     },
     {
-      "id": "hojaldre",
-      "categoria": "gildas",
       "nombre": "Brochetas de hojaldre",
+      "categoria": "gildas",
       "descripcion": "Hojaldre horneado trenzado con aceituna verde y negra. Para servir templado.",
       "imagen": "/imagenes/productos/hojaldre.jpg",
       "formatos": [
@@ -131,12 +120,12 @@
           "nombre": "20 uds",
           "precio": 22
         }
-      ]
+      ],
+      "id": "hojaldre"
     },
     {
-      "id": "aceituna-casa",
-      "categoria": "aceitunas",
       "nombre": "Aceituna partida aliñada",
+      "categoria": "aceitunas",
       "descripcion": "Aliño con ajo, tomillo, hinojo y pimiento.",
       "imagen": "/imagenes/productos/aceitunas.jpg",
       "formatos": [
@@ -148,12 +137,12 @@
           "nombre": "1 kg",
           "precio": 8.5
         }
-      ]
+      ],
+      "id": "aceituna-casa"
     },
     {
-      "id": "gordal",
-      "categoria": "aceitunas",
       "nombre": "Gordal aliñada",
+      "categoria": "aceitunas",
       "descripcion": "Aceituna grande y carnosa, aliñada.",
       "imagen": "/imagenes/productos/gordal.jpg",
       "formatos": [
@@ -165,12 +154,12 @@
           "nombre": "1 kg",
           "precio": 11
         }
-      ]
+      ],
+      "id": "gordal"
     },
     {
-      "id": "manzanilla-anchoa",
-      "categoria": "aceitunas",
       "nombre": "Manzanilla rellena de anchoa",
+      "categoria": "aceitunas",
       "descripcion": "La aceituna de aperitivo por excelencia.",
       "imagen": "/imagenes/productos/manzanilla-anchoa.jpg",
       "dibujo": "olive",
@@ -183,12 +172,12 @@
           "nombre": "1 kg",
           "precio": 10
         }
-      ]
+      ],
+      "id": "manzanilla-anchoa"
     },
     {
-      "id": "negra",
-      "categoria": "aceitunas",
       "nombre": "Aceituna negra aliñada",
+      "categoria": "aceitunas",
       "descripcion": "Negra natural de sabor intenso con aceite y orégano.",
       "imagen": "/imagenes/productos/negra.jpg",
       "dibujo": "olive",
@@ -201,12 +190,12 @@
           "nombre": "1 kg",
           "precio": 9.5
         }
-      ]
+      ],
+      "id": "negra"
     },
     {
-      "id": "encurtidos",
-      "categoria": "aceitunas",
       "nombre": "Variado de encurtidos",
+      "categoria": "aceitunas",
       "descripcion": "Cebollitas, pepinillos, piparras, zanahoria y coliflor.",
       "imagen": "/imagenes/productos/encurtidos.jpg",
       "formatos": [
@@ -218,12 +207,12 @@
           "nombre": "1 kg",
           "precio": 9.5
         }
-      ]
+      ],
+      "id": "encurtidos"
     },
     {
-      "id": "mojama",
-      "categoria": "salazones",
       "nombre": "Mojama de atún extra",
+      "categoria": "salazones",
       "descripcion": "Lomo de atún curado en sal. Córtala muy fina con almendra y aceite.",
       "imagen": "/imagenes/productos/mojama.jpg",
       "etiqueta": "Favorita",
@@ -236,12 +225,12 @@
           "nombre": "Taco 500 g",
           "precio": 38
         }
-      ]
+      ],
+      "id": "mojama"
     },
     {
-      "id": "hueva-maruca",
-      "categoria": "salazones",
       "nombre": "Hueva de maruca",
+      "categoria": "salazones",
       "descripcion": "Curada y prensada, de sabor marino y textura firme.",
       "dibujo": "fish",
       "formatos": [
@@ -253,12 +242,12 @@
           "nombre": "300 g",
           "precio": 21
         }
-      ]
+      ],
+      "id": "hueva-maruca"
     },
     {
-      "id": "hueva-atun",
-      "categoria": "salazones",
       "nombre": "Hueva de atún",
+      "categoria": "salazones",
       "descripcion": "La joya de las salazones mediterráneas. En lonchas finas.",
       "dibujo": "fish",
       "formatos": [
@@ -270,12 +259,12 @@
           "nombre": "200 g",
           "precio": 37
         }
-      ]
+      ],
+      "id": "hueva-atun"
     },
     {
-      "id": "tonyina",
-      "categoria": "salazones",
       "nombre": "Tonyina de sorra",
+      "categoria": "salazones",
       "descripcion": "Ventresca de atún en salazón, típica de la Marina. Ideal en ensalada.",
       "dibujo": "fish",
       "formatos": [
@@ -287,12 +276,12 @@
           "nombre": "500 g",
           "precio": 21
         }
-      ]
+      ],
+      "id": "tonyina"
     },
     {
-      "id": "bacalao",
-      "categoria": "salazones",
       "nombre": "Bacalao seco",
+      "categoria": "salazones",
       "descripcion": "Para desmigar en ensaladas o con patatas cocidas y aceitunas negras.",
       "imagen": "/imagenes/productos/bacalao.jpg",
       "formatos": [
@@ -304,12 +293,12 @@
           "nombre": "1 kg",
           "precio": 23
         }
-      ]
+      ],
+      "id": "bacalao"
     },
     {
-      "id": "capellan",
-      "categoria": "salazones",
       "nombre": "Capellán seco",
+      "categoria": "salazones",
       "descripcion": "Bacaladilla secada al sol. Para asar y desmigar con aceite.",
       "dibujo": "fish",
       "formatos": [
@@ -321,12 +310,12 @@
           "nombre": "250 g",
           "precio": 9.5
         }
-      ]
+      ],
+      "id": "capellan"
     },
     {
-      "id": "anchoas",
-      "categoria": "salazones",
       "nombre": "Anchoas del Cantábrico 00",
+      "categoria": "salazones",
       "descripcion": "Filetes grandes en aceite de oliva. Sobre tostada con tomate, sin más.",
       "imagen": "/imagenes/productos/anchoas.jpg",
       "formatos": [
@@ -338,12 +327,12 @@
           "nombre": "Lata 16 filetes",
           "precio": 17.5
         }
-      ]
+      ],
+      "id": "anchoas"
     },
     {
-      "id": "bandeja-gildas",
-      "categoria": "bandejas",
       "nombre": "Bandeja de gildas variadas",
+      "categoria": "bandejas",
       "descripcion": "Anchoa, boquerón, queso y picante, montadas el mismo día.",
       "imagen": "/imagenes/productos/bandeja.jpg",
       "etiqueta": "Para compartir",
@@ -356,12 +345,12 @@
           "nombre": "48 uds · 16 pax",
           "precio": 80
         }
-      ]
+      ],
+      "id": "bandeja-gildas"
     },
     {
-      "id": "bandeja-banderillas",
-      "categoria": "bandejas",
       "nombre": "Bandeja de banderillas",
+      "categoria": "bandejas",
       "descripcion": "Banderillas marineras y de encurtidos en bandeja lista para servir.",
       "imagen": "/imagenes/productos/bandeja2.jpg",
       "formatos": [
@@ -373,12 +362,12 @@
           "nombre": "48 uds · 16 pax",
           "precio": 99
         }
-      ]
+      ],
+      "id": "bandeja-banderillas"
     },
     {
-      "id": "tabla-salazones",
-      "categoria": "bandejas",
       "nombre": "Tabla de salazones",
+      "categoria": "bandejas",
       "descripcion": "Mojama, huevas, tonyina y almendra marcona con aceite de oliva.",
       "imagen": "/imagenes/productos/tabla-salazones.jpg",
       "dibujo": "fish",
@@ -391,12 +380,12 @@
           "nombre": "12–15 pax",
           "precio": 85
         }
-      ]
+      ],
+      "id": "tabla-salazones"
     },
     {
-      "id": "navidad",
-      "categoria": "bandejas",
       "nombre": "Lote de Navidad",
+      "categoria": "bandejas",
       "descripcion": "Mojama, hueva, gildas y aceitunas en caja regalo.",
       "imagen": "/imagenes/productos/navidad.jpg",
       "etiqueta": "Temporada",
@@ -409,9 +398,20 @@
           "nombre": "Lote grande",
           "precio": 69
         }
-      ]
+      ],
+      "id": "navidad"
     }
   ],
+  "ajustes": {
+    "whatsapp": "34662377879",
+    "bizum": "662 377 879",
+    "email": "",
+    "pedidoMinimo": 0,
+    "diasAntelacion": 1,
+    "titular": "",
+    "nif": "",
+    "domicilio": ""
+  },
   "galeria": [
     {
       "imagen": "/imagenes/galeria/mostrador-alinos.jpg"
