@@ -11,7 +11,9 @@ window.CFG = {
   email: '',                               // correo real que recibe pedidos; vacio = muestra 'Correo: proximamente'
   bizum: '662 377 879',                    // CAMBIAR si el Bizum va a otro número
   pedidoMinimo: 0,                         // en euros; 0 = sin mínimo
-  diasAntelacion: 1                        // días mínimos para la recogida
+  diasAntelacion: 1,                       // días mínimos para la recogida
+  // Datos del titular (obligatorios en el Aviso legal). Rellenar antes de publicar.
+  legal: { titular: '', nif: '', domicilio: '' }
 };
 
 /* ========= CATÁLOGO (precios de muestra) ========= */

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aviso legal · Salazones Ferrando</title>
+<meta name="description" content="Aviso legal de la web de Salazones Ferrando, Callosa d'en Sarrià.">
+<meta name="robots" content="noindex,follow">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="assets/css/estilo.css">
+</head>
+<body>
+<header><div class="hd">
+ <a class="brand" href="./" aria-label="Salazones Ferrando, inicio"><img src="imagenes/logo.png" alt="Logotipo de Ferrando"><span><b>Salazones Ferrando</b><small>Volver a la tienda</small></span></a>
+</div></header>
+<main class="legal wrap">
+<h1>Aviso legal</h1>
+<p class="upd">Última actualización: 20 de diciembre de 2026</p>
+
+<h2>1. Titular del sitio web</h2>
+<p>En cumplimiento de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), se informa de que el titular de este sitio web es:</p>
+<ul>
+<li><b>Titular:</b> <span data-l="titular"></span></li>
+<li><b>NIF:</b> <span data-l="nif"></span></li>
+<li><b>Domicilio:</b> <span data-l="domicilio"></span></li>
+<li><b>Teléfono y WhatsApp:</b> <a href="https://wa.me/34662377879">+34 662 377 879</a></li>
+<li><b>Correo electrónico:</b> <span data-l="email"></span></li>
+<li><b>Actividad:</b> venta de gildas, banderillas, aceitunas aliñadas, salazones y bandejas para eventos, con recogida en Callosa d'en Sarrià (Alicante).</li>
+</ul>
+<h2>2. Objeto</h2>
+<p>Este sitio web presenta los productos de Salazones Ferrando y permite preparar un pedido que se envía por WhatsApp para su recogida. Su uso implica la aceptación de este aviso legal y de las <a href="condiciones">condiciones de uso y pedido</a>.</p>
+<h2>3. Propiedad intelectual e industrial</h2>
+<p>Los textos, el diseño, el logotipo y las fotografías propias de la web pertenecen a su titular o se usan con la debida autorización o licencia. Algunas imágenes de producto son fotografías de uso libre y pueden no corresponder exactamente al producto servido. No se permite su reproducción o uso comercial sin permiso del titular.</p>
+<h2>4. Responsabilidad</h2>
+<p>El titular procura que la información sea exacta, pero precios, disponibilidad y formatos pueden cambiar. Los precios y productos mostrados son orientativos hasta que el titular confirma el pedido. No se responde de interrupciones del servicio ni de los contenidos de sitios enlazados (WhatsApp, Instagram), que se rigen por sus propias condiciones.</p>
+<h2>5. Legislación y jurisdicción</h2>
+<p>Este aviso se rige por la legislación española. Para cualquier controversia con consumidores serán competentes los juzgados y tribunales de su domicilio, conforme a la normativa de consumo.</p>
+
+<p class="nav2"><a href="aviso-legal">Aviso legal</a> · <a href="privacidad">Privacidad</a> · <a href="cookies">Cookies</a> · <a href="condiciones">Condiciones de uso y pedido</a> · <a href="./">Volver a la tienda</a></p>
+</main>
+<script src="datos/catalogo.js"></script>
+<script>
+(function(){var L=(window.CFG&&CFG.legal)||{};var map={titular:L.titular,nif:L.nif,domicilio:L.domicilio,email:(window.CFG&&CFG.email)||''};
+document.querySelectorAll('[data-l]').forEach(function(e){var v=map[e.dataset.l];if(v){e.textContent=v}else if(e.dataset.l==='email'){e.textContent='consulta por WhatsApp o teléfono'}else{e.textContent='[pendiente de completar]';e.className='pend'}})})();
+</script>
+</body>
+</html>

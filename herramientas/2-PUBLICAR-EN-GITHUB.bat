@@ -39,6 +39,7 @@ git config --global user.email "%GE%"
 :identidad_ok
 
 findstr /m "DOMINIO_PENDIENTE" ..\index.html >nul 2>&1 && (echo.& echo AVISO: aun no has puesto la direccion real de la web ^(SEO^). Ejecuta 3-PONER-DIRECCION-WEB.bat cuando la sepas.& echo.)
+findstr /c:"titular: ''" ..\datos\catalogo.js >nul 2>&1 && (echo.& echo AVISO: faltan los datos del titular para el Aviso legal ^(datos\catalogo.js, bloque legal^).& echo.)
 git add -A
 git diff --cached --quiet
 if not errorlevel 1 goto sin_cambios

@@ -141,6 +141,7 @@ $('#closeCart').addEventListener('click',closeCart);
 scrim.addEventListener('click',()=>{closeCart();nav.classList.remove('open');});
 addEventListener('keydown',e=>{ if(e.key==='Escape'){closeCart();nav.classList.remove('open');} });
 $('#menuBtn').addEventListener('click',e=>{ e.stopPropagation(); const o=nav.classList.toggle('open'); $('#menuBtn').setAttribute('aria-expanded',o); scrim.classList.toggle('on',o); });
+$('#closeNav').addEventListener('click',()=>{ nav.classList.remove('open'); scrim.classList.remove('on'); $('#menuBtn').setAttribute('aria-expanded','false'); });
 nav.addEventListener('click',e=>{ if(e.target.closest('a')){ nav.classList.remove('open'); scrim.classList.remove('on'); } });
 
 $('#tabs').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; cat=b.dataset.cat; drawTabs(); drawGrid(); });
