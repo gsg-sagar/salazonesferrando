@@ -1,0 +1,435 @@
+{
+  "ajustes": {
+    "whatsapp": "34662377879",
+    "bizum": "662 377 879",
+    "email": "",
+    "pedidoMinimo": 0,
+    "diasAntelacion": 1,
+    "titular": "",
+    "nif": "",
+    "domicilio": ""
+  },
+  "categorias": [
+    {
+      "id": "gildas",
+      "nombre": "Gildas y banderillas"
+    },
+    {
+      "id": "aceitunas",
+      "nombre": "Aceitunas"
+    },
+    {
+      "id": "salazones",
+      "nombre": "Salazones"
+    },
+    {
+      "id": "bandejas",
+      "nombre": "Bandejas"
+    }
+  ],
+  "productos": [
+    {
+      "id": "gilda-anchoa",
+      "categoria": "gildas",
+      "nombre": "Gilda clásica de anchoa",
+      "descripcion": "Anchoa del Cantábrico, piparra tierna y aceituna manzanilla, en aceite de oliva.",
+      "imagen": "/imagenes/productos/gilda.jpg",
+      "etiqueta": "La de siempre",
+      "formatos": [
+        {
+          "nombre": "Caja 6 uds",
+          "precio": 11.5
+        },
+        {
+          "nombre": "Caja 12 uds",
+          "precio": 21
+        }
+      ]
+    },
+    {
+      "id": "gilda-boqueron",
+      "categoria": "gildas",
+      "nombre": "Gilda de boquerón",
+      "descripcion": "Boquerón en vinagre, piparra y aceituna. Suave y fresca.",
+      "imagen": "/imagenes/productos/gilda-boqueron.jpg",
+      "dibujo": "fish",
+      "formatos": [
+        {
+          "nombre": "Caja 6 uds",
+          "precio": 9.5
+        },
+        {
+          "nombre": "Caja 12 uds",
+          "precio": 17.5
+        }
+      ]
+    },
+    {
+      "id": "gilda-queso",
+      "categoria": "gildas",
+      "nombre": "Gilda de queso curado",
+      "descripcion": "Dado de queso curado, aceituna y anchoa con un hilo de aceite.",
+      "imagen": "/imagenes/productos/gilda-queso.jpg",
+      "formatos": [
+        {
+          "nombre": "Caja 6 uds",
+          "precio": 10.5
+        },
+        {
+          "nombre": "Caja 12 uds",
+          "precio": 19.5
+        }
+      ]
+    },
+    {
+      "id": "gilda-picante",
+      "categoria": "gildas",
+      "nombre": "Gilda picante",
+      "descripcion": "Doble piparra y guindilla para los que quieren un punto más.",
+      "imagen": "/imagenes/productos/piparras.jpg",
+      "formatos": [
+        {
+          "nombre": "Caja 6 uds",
+          "precio": 10.5
+        },
+        {
+          "nombre": "Caja 12 uds",
+          "precio": 19.5
+        }
+      ]
+    },
+    {
+      "id": "banderilla-marinera",
+      "categoria": "gildas",
+      "nombre": "Banderilla marinera",
+      "descripcion": "Langostino, huevo de codorniz, anchoa y aceituna negra.",
+      "imagen": "/imagenes/productos/marinera.jpg",
+      "etiqueta": "Novedad",
+      "formatos": [
+        {
+          "nombre": "Caja 6 uds",
+          "precio": 14
+        },
+        {
+          "nombre": "Caja 12 uds",
+          "precio": 26
+        }
+      ]
+    },
+    {
+      "id": "hojaldre",
+      "categoria": "gildas",
+      "nombre": "Brochetas de hojaldre",
+      "descripcion": "Hojaldre horneado trenzado con aceituna verde y negra. Para servir templado.",
+      "imagen": "/imagenes/productos/hojaldre.jpg",
+      "formatos": [
+        {
+          "nombre": "10 uds",
+          "precio": 12
+        },
+        {
+          "nombre": "20 uds",
+          "precio": 22
+        }
+      ]
+    },
+    {
+      "id": "aceituna-casa",
+      "categoria": "aceitunas",
+      "nombre": "Aceituna partida aliñada",
+      "descripcion": "Aliño con ajo, tomillo, hinojo y pimiento.",
+      "imagen": "/imagenes/productos/aceitunas.jpg",
+      "formatos": [
+        {
+          "nombre": "500 g",
+          "precio": 4.5
+        },
+        {
+          "nombre": "1 kg",
+          "precio": 8.5
+        }
+      ]
+    },
+    {
+      "id": "gordal",
+      "categoria": "aceitunas",
+      "nombre": "Gordal aliñada",
+      "descripcion": "Aceituna grande y carnosa, aliñada.",
+      "imagen": "/imagenes/productos/gordal.jpg",
+      "formatos": [
+        {
+          "nombre": "500 g",
+          "precio": 6
+        },
+        {
+          "nombre": "1 kg",
+          "precio": 11
+        }
+      ]
+    },
+    {
+      "id": "manzanilla-anchoa",
+      "categoria": "aceitunas",
+      "nombre": "Manzanilla rellena de anchoa",
+      "descripcion": "La aceituna de aperitivo por excelencia.",
+      "imagen": "/imagenes/productos/manzanilla-anchoa.jpg",
+      "dibujo": "olive",
+      "formatos": [
+        {
+          "nombre": "500 g",
+          "precio": 5.5
+        },
+        {
+          "nombre": "1 kg",
+          "precio": 10
+        }
+      ]
+    },
+    {
+      "id": "negra",
+      "categoria": "aceitunas",
+      "nombre": "Aceituna negra aliñada",
+      "descripcion": "Negra natural de sabor intenso con aceite y orégano.",
+      "imagen": "/imagenes/productos/negra.jpg",
+      "dibujo": "olive",
+      "formatos": [
+        {
+          "nombre": "500 g",
+          "precio": 5
+        },
+        {
+          "nombre": "1 kg",
+          "precio": 9.5
+        }
+      ]
+    },
+    {
+      "id": "encurtidos",
+      "categoria": "aceitunas",
+      "nombre": "Variado de encurtidos",
+      "descripcion": "Cebollitas, pepinillos, piparras, zanahoria y coliflor.",
+      "imagen": "/imagenes/productos/encurtidos.jpg",
+      "formatos": [
+        {
+          "nombre": "500 g",
+          "precio": 5
+        },
+        {
+          "nombre": "1 kg",
+          "precio": 9.5
+        }
+      ]
+    },
+    {
+      "id": "mojama",
+      "categoria": "salazones",
+      "nombre": "Mojama de atún extra",
+      "descripcion": "Lomo de atún curado en sal. Córtala muy fina con almendra y aceite.",
+      "imagen": "/imagenes/productos/mojama.jpg",
+      "etiqueta": "Favorita",
+      "formatos": [
+        {
+          "nombre": "200 g",
+          "precio": 16
+        },
+        {
+          "nombre": "Taco 500 g",
+          "precio": 38
+        }
+      ]
+    },
+    {
+      "id": "hueva-maruca",
+      "categoria": "salazones",
+      "nombre": "Hueva de maruca",
+      "descripcion": "Curada y prensada, de sabor marino y textura firme.",
+      "dibujo": "fish",
+      "formatos": [
+        {
+          "nombre": "150 g",
+          "precio": 11
+        },
+        {
+          "nombre": "300 g",
+          "precio": 21
+        }
+      ]
+    },
+    {
+      "id": "hueva-atun",
+      "categoria": "salazones",
+      "nombre": "Hueva de atún",
+      "descripcion": "La joya de las salazones mediterráneas. En lonchas finas.",
+      "dibujo": "fish",
+      "formatos": [
+        {
+          "nombre": "100 g",
+          "precio": 19
+        },
+        {
+          "nombre": "200 g",
+          "precio": 37
+        }
+      ]
+    },
+    {
+      "id": "tonyina",
+      "categoria": "salazones",
+      "nombre": "Tonyina de sorra",
+      "descripcion": "Ventresca de atún en salazón, típica de la Marina. Ideal en ensalada.",
+      "dibujo": "fish",
+      "formatos": [
+        {
+          "nombre": "200 g",
+          "precio": 9
+        },
+        {
+          "nombre": "500 g",
+          "precio": 21
+        }
+      ]
+    },
+    {
+      "id": "bacalao",
+      "categoria": "salazones",
+      "nombre": "Bacalao seco",
+      "descripcion": "Para desmigar en ensaladas o con patatas cocidas y aceitunas negras.",
+      "imagen": "/imagenes/productos/bacalao.jpg",
+      "formatos": [
+        {
+          "nombre": "500 g",
+          "precio": 12
+        },
+        {
+          "nombre": "1 kg",
+          "precio": 23
+        }
+      ]
+    },
+    {
+      "id": "capellan",
+      "categoria": "salazones",
+      "nombre": "Capellán seco",
+      "descripcion": "Bacaladilla secada al sol. Para asar y desmigar con aceite.",
+      "dibujo": "fish",
+      "formatos": [
+        {
+          "nombre": "100 g",
+          "precio": 4
+        },
+        {
+          "nombre": "250 g",
+          "precio": 9.5
+        }
+      ]
+    },
+    {
+      "id": "anchoas",
+      "categoria": "salazones",
+      "nombre": "Anchoas del Cantábrico 00",
+      "descripcion": "Filetes grandes en aceite de oliva. Sobre tostada con tomate, sin más.",
+      "imagen": "/imagenes/productos/anchoas.jpg",
+      "formatos": [
+        {
+          "nombre": "Lata 8 filetes",
+          "precio": 9.5
+        },
+        {
+          "nombre": "Lata 16 filetes",
+          "precio": 17.5
+        }
+      ]
+    },
+    {
+      "id": "bandeja-gildas",
+      "categoria": "bandejas",
+      "nombre": "Bandeja de gildas variadas",
+      "descripcion": "Anchoa, boquerón, queso y picante, montadas el mismo día.",
+      "imagen": "/imagenes/productos/bandeja.jpg",
+      "etiqueta": "Para compartir",
+      "formatos": [
+        {
+          "nombre": "24 uds · 8 pax",
+          "precio": 42
+        },
+        {
+          "nombre": "48 uds · 16 pax",
+          "precio": 80
+        }
+      ]
+    },
+    {
+      "id": "bandeja-banderillas",
+      "categoria": "bandejas",
+      "nombre": "Bandeja de banderillas",
+      "descripcion": "Banderillas marineras y de encurtidos en bandeja lista para servir.",
+      "imagen": "/imagenes/productos/bandeja2.jpg",
+      "formatos": [
+        {
+          "nombre": "24 uds · 8 pax",
+          "precio": 52
+        },
+        {
+          "nombre": "48 uds · 16 pax",
+          "precio": 99
+        }
+      ]
+    },
+    {
+      "id": "tabla-salazones",
+      "categoria": "bandejas",
+      "nombre": "Tabla de salazones",
+      "descripcion": "Mojama, huevas, tonyina y almendra marcona con aceite de oliva.",
+      "imagen": "/imagenes/productos/tabla-salazones.jpg",
+      "dibujo": "fish",
+      "formatos": [
+        {
+          "nombre": "6–8 pax",
+          "precio": 45
+        },
+        {
+          "nombre": "12–15 pax",
+          "precio": 85
+        }
+      ]
+    },
+    {
+      "id": "navidad",
+      "categoria": "bandejas",
+      "nombre": "Lote de Navidad",
+      "descripcion": "Mojama, hueva, gildas y aceitunas en caja regalo.",
+      "imagen": "/imagenes/productos/navidad.jpg",
+      "etiqueta": "Temporada",
+      "formatos": [
+        {
+          "nombre": "Lote pequeño",
+          "precio": 39
+        },
+        {
+          "nombre": "Lote grande",
+          "precio": 69
+        }
+      ]
+    }
+  ],
+  "galeria": [
+    {
+      "imagen": "/imagenes/galeria/mostrador-alinos.jpg"
+    },
+    {
+      "imagen": "/imagenes/productos/cebollitas.jpg"
+    },
+    {
+      "imagen": "/imagenes/galeria/mostrador-aceitunas.jpg"
+    },
+    {
+      "imagen": "/imagenes/productos/marinera.jpg"
+    },
+    {
+      "imagen": "/imagenes/galeria/mostrador-encurtidos.jpg"
+    },
+    {
+      "imagen": "/imagenes/productos/hojaldre.jpg"
+    }
+  ]
+}

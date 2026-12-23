@@ -13,7 +13,7 @@ prototipo-anterior\ Copia de la web anterior por si hiciera falta volver atras.
 ESTRUCTURA DE LA WEB
   index.html            Pagina principal (tienda, bandejas, receta, como pedir, contacto)
   404.html              Pagina de error
-  datos\catalogo.js     PRODUCTOS, PRECIOS Y CONFIGURACION (telefono, correo, Bizum, minimo)
+  datos\tienda.json     PRODUCTOS, PRECIOS Y CONFIGURACION (telefono, correo, Bizum, minimo). Se edita desde el panel Pages CMS
   assets\css\           Estilos
   assets\js\            Carrito y pedidos por WhatsApp / correo
   assets\fonts\         Tipografias (Young Serif y Figtree), servidas desde la propia web

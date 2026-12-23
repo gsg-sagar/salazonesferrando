@@ -34,6 +34,7 @@ function drawTabs(){
 }
 function drawGrid(){
   const list = P.filter(p=>cat==='todo'||p.c===cat);
+  if(!list.length){ $('#grid').innerHTML = `<p class="empty" style="grid-column:1/-1">${window.tiendaError?'No hemos podido cargar la tienda. Recarga la página o escríbenos por WhatsApp.':'No hay productos en esta categoría.'}</p>`; return; }
   $('#grid').innerHTML = list.map(p=>`
    <article class="card" data-id="${p.id}">
     <div class="ph">${pic(p)}${p.tag?`<span class="tag">${esc(p.tag)}</span>`:''}</div>

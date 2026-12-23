@@ -1,45 +1,37 @@
 # Editar la tienda
 
-Todo lo que cambia a menudo está en **`datos/catalogo.js`**. Ábrelo con el Bloc de notas o VS Code.
+Todo lo que cambia a menudo (productos, precios, fotos, teléfono, Bizum…) está en **`datos/tienda.json`**.
+Se edita desde un panel web, sin tocar código, con **Pages CMS**.
 
-## Datos de contacto y pedidos (arriba del archivo)
+## Entrar al panel
 
-```js
-whatsapp: '34662377879',                 // número que recibe los pedidos (con 34 delante, sin espacios)
-email: 'pedidos@salazonesferrando.es',   // CAMBIAR por el correo real
-bizum: '662 377 879',                    // número de Bizum que se muestra al cliente
-pedidoMinimo: 0,                         // en euros; 0 = sin mínimo (la prueba anterior tenía 100)
-diasAntelacion: 1                        // días mínimos entre el pedido y la recogida
-```
+1. Ve a <https://app.pagescms.org> e inicia sesión con la cuenta de GitHub.
+2. Elige el repositorio **salazonesferrando**, rama **main**.
+3. Verás dos apartados en **Tienda**:
+   - **Productos y precios**: nombre, categoría, descripción, foto, etiqueta y formatos con su precio.
+   - **Pedidos, contacto y datos legales**: WhatsApp, Bizum, correo, pedido mínimo, días de antelación, datos del titular (Aviso legal) y galería de Contacto.
+4. Guarda con **Save**. Los cambios se publican solos en 1–2 minutos (a veces hay que recargar la web con Ctrl+F5).
 
 ## Cambiar un precio
 
-Cada producto tiene sus formatos en `v`, con el nombre y el precio en euros:
-
-```js
-v:[['Caja 6 uds',11.5],['Caja 12 uds',21]]
-```
-
-Usa punto para los decimales (11.5, no 11,5).
+Abre el producto, cambia el precio del formato (con punto para los decimales: `11.5`) y guarda.
 
 ## Añadir un producto
 
-Copia una línea entera de otro producto de la misma categoría y cambia:
+**Add an entry** en Productos. Rellena nombre, categoría, descripción, foto y formatos. En *Identificador* escribe un nombre corto sin espacios ni tildes y que no se repita (`gilda-atun`). No lo cambies después.
 
-- `id`: un nombre corto sin espacios ni tildes, que no se repita (`gilda-atun`).
-- `c`: categoría: `gildas`, `aceitunas`, `salazones` o `bandejas`.
-- `n`: nombre, `d`: descripción.
-- `img`: nombre de la foto dentro de `imagenes/productos/` (o `null` para mostrar un dibujo).
-- `ic`: dibujo si no hay foto: `'olive'`, `'fish'` o `'pepper'`.
-- `tag` (opcional): etiqueta morada, por ejemplo `'Novedad'`.
+## Quitar un producto
 
-Para quitar un producto, borra su línea completa.
+Elimina su entrada en la lista y guarda.
 
 ## Fotos
 
-Cuadradas, de unos 900 × 900 px y en JPG. Ponlas en `imagenes/productos/` con un nombre sin espacios ni tildes.
+Cuadradas, unos 900 × 900 px, JPG. Se suben desde el propio campo de foto y quedan en `imagenes/productos/`. Sin foto se muestra un dibujo.
 
-## Comprobar y publicar
+## A mano (sin panel)
 
-1. `herramientas/1-VER-WEB-LOCAL.bat` → se abre http://localhost:8020
-2. Si todo está bien: `herramientas/2-PUBLICAR-EN-GITHUB.bat`
+Puedes editar `datos/tienda.json` directamente. Ojo con las comas y las comillas. El panel está definido en `.pages.yml`.
+
+## Si algo no carga
+
+La web lee `datos/tienda.json` al abrirse. Si el archivo tiene un error de formato, la tienda sale vacía con un aviso. Revisa el último cambio en GitHub (pestaña *Commits*) y vuelve atrás.

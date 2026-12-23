@@ -1,0 +1,135 @@
+# Panel de edición (Pages CMS) — https://pagescms.org
+# Edita datos/tienda.json: productos, precios, fotos y datos de contacto de la tienda.
+# Solo usa opciones documentadas en https://pagescms.org/docs/reference.md
+media:
+  input: imagenes
+  output: /imagenes
+settings:
+  content:
+    merge: true
+content:
+- name: tienda
+  label: Tienda
+  icon: ShoppingBag01
+  type: group
+  items:
+  - name: productos
+    label: Productos y precios
+    icon: ShoppingBag01
+    type: file
+    path: datos/tienda.json
+    format: json
+    fields:
+    - name: productos
+      label: Productos
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{nombre}'
+      fields:
+      - name: nombre
+        label: Nombre del producto
+        type: string
+      - name: categoria
+        label: Categoría
+        type: select
+        options:
+          values:
+          - value: gildas
+            label: Gildas y banderillas
+          - value: aceitunas
+            label: Aceitunas
+          - value: salazones
+            label: Salazones
+          - value: bandejas
+            label: Bandejas
+      - name: descripcion
+        label: Descripción corta
+        type: text
+      - name: imagen
+        label: Foto (cuadrada, unos 900 × 900 px). Sin foto se muestra un dibujo.
+        type: image
+        options:
+          path: imagenes/productos
+      - name: dibujo
+        label: Dibujo si no hay foto
+        type: select
+        options:
+          values:
+          - value: olive
+            label: Aceituna
+          - value: fish
+            label: Pescado
+          - value: pepper
+            label: Piparra
+      - name: etiqueta
+        label: Etiqueta morada (opcional, ej. Novedad, Temporada)
+        type: string
+      - name: formatos
+        label: Formatos y precios
+        description: Cada formato es una opción del desplegable. El precio en euros, con punto para los decimales (ej. 11.5).
+        type: object
+        list:
+          min: 1
+          collapsible:
+            collapsed: false
+            summary: '{nombre} · {precio} €'
+        fields:
+        - name: nombre
+          label: Formato (ej. Caja 6 uds, 500 g)
+          type: string
+        - name: precio
+          label: Precio (€)
+          type: number
+      - name: id
+        label: Identificador (no cambiar)
+        description: Nombre corto sin espacios ni tildes, que no se repita (ej. gilda-atun). En un producto nuevo, escríbelo una vez; en uno existente, déjalo como está.
+        type: string
+    icon: ShoppingBag01
+  - name: ajustes
+    label: Pedidos, contacto y datos legales
+    icon: Settings02
+    type: file
+    path: datos/tienda.json
+    format: json
+    fields:
+    - name: ajustes
+      label: Ajustes
+      type: object
+      fields:
+      - name: whatsapp
+        label: WhatsApp que recibe los pedidos (con 34 delante, sin espacios)
+        type: string
+      - name: bizum
+        label: Número de Bizum que se muestra al cliente
+        type: string
+      - name: email
+        label: Correo que recibe pedidos (déjalo vacío si no lo usas)
+        type: string
+      - name: pedidoMinimo
+        label: Pedido mínimo en euros (0 = sin mínimo)
+        type: number
+      - name: diasAntelacion
+        label: Días mínimos entre el pedido y la recogida
+        type: number
+      - name: titular
+        label: Titular del negocio (Aviso legal)
+        type: string
+      - name: nif
+        label: NIF / CIF (Aviso legal)
+        type: string
+      - name: domicilio
+        label: Domicilio (Aviso legal)
+        type: string
+    - name: galeria
+      label: Galería de la sección Contacto
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: Foto {index}
+      fields:
+      - name: imagen
+        label: Foto
+        type: image
