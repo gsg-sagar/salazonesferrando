@@ -14,7 +14,7 @@ window.tiendaLista = fetch('datos/tienda.json', {cache: 'no-cache'})
     window.CATS = [['todo', 'Todo']].concat((d.categorias || []).map(function (c) { return [c.id, c.nombre]; }));
     window.P = (d.productos || []).filter(function (p) { return p.id && p.nombre && (p.formatos || []).length; }).map(function (p) {
       return {id: p.id, c: p.categoria, n: p.nombre, d: p.descripcion || '',
-        img: p.imagen ? p.imagen.replace(/^\/?imagenes\/productos\//, '') : null,
+        img: p.imagen ? p.imagen.replace(/^\/?imagenes\/productos\//, '').replace(/^\/?imagenes\//, '../') : null,
         ic: p.dibujo || undefined, tag: p.etiqueta || undefined,
         v: p.formatos.map(function (f) { return [f.nombre, +f.precio || 0]; })};
     });

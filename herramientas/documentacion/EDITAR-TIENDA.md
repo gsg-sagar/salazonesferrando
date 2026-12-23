@@ -7,9 +7,10 @@ Se edita desde un panel web, sin tocar código, con **Pages CMS**.
 
 1. Ve a <https://app.pagescms.org> e inicia sesión con la cuenta de GitHub.
 2. Elige el repositorio **salazonesferrando**, rama **main**.
-3. Verás dos apartados en **Tienda**:
-   - **Productos y precios**: nombre, categoría, descripción, foto, etiqueta y formatos con su precio.
-   - **Pedidos, contacto y datos legales**: WhatsApp, Bizum, correo, pedido mínimo, días de antelación, datos del titular (Aviso legal) y galería de Contacto.
+3. Abre **Tienda (productos, precios y ajustes)**. Dentro hay tres bloques:
+   - **Productos**: nombre, categoría, descripción, foto, etiqueta y formatos con su precio.
+   - **Pedidos, contacto y datos legales**: WhatsApp, Bizum, correo, pedido mínimo, días de antelación y datos del titular (Aviso legal).
+   - **Galería** de la sección Contacto.
 4. Guarda con **Save**. Los cambios se publican solos en 1–2 minutos (a veces hay que recargar la web con Ctrl+F5).
 
 ## Cambiar un precio
@@ -26,7 +27,7 @@ Elimina su entrada en la lista y guarda.
 
 ## Fotos
 
-Cuadradas, unos 900 × 900 px, JPG. Se suben desde el propio campo de foto y quedan en `imagenes/productos/`. Sin foto se muestra un dibujo.
+Cuadradas, unos 900 × 900 px, JPG. Se suben desde el propio campo de foto y quedan en la carpeta `imagenes/` (la web las encuentra igual). Sin foto se muestra un dibujo.
 
 ## A mano (sin panel)
 
